@@ -4,8 +4,6 @@ An agentic AI system that researches any topic on its own. Give it a topic and a
 
 ## How it works
 
-![Architecture diagram](docs/architecture.png)
-
 The pipeline has four stages that share one state dictionary:
 
 | #   | Stage            | Built with                                         | What it does                                                                                                                  |
