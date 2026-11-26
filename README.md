@@ -1,4 +1,4 @@
-# Multi-Agent Research System
+# Multi-Agent AI Research System
 
 An agentic AI system that researches any topic on its own. Give it a topic and a team of specialised agents searches the live web, reads the best source in depth, writes a structured report, and then critiques that report like a senior reviewer. Everything runs through a Streamlit interface.
 
